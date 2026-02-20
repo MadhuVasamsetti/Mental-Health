@@ -1,0 +1,174 @@
+/* ===============================
+   GOOGLE FONT
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* ===============================
+   BODY STYLING
+================================ */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    /* Animated Gradient Background */
+    background: linear-gradient(-45deg, #0f2027, #203a43, #2c5364, #1c1c1c);
+    background-size: 400% 400%;
+    animation: gradientAnimation 12s ease infinite;
+}
+
+/* Gradient Animation */
+@keyframes gradientAnimation {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ===============================
+   MAIN CONTAINER
+================================ */
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* ===============================
+   GLASS CARD
+================================ */
+.glass-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    padding: 50px;
+    border-radius: 25px;
+    width: 450px;
+    color: white;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease;
+}
+
+/* Card Animation */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===============================
+   TITLES
+================================ */
+h1 {
+    text-align: center;
+    margin-bottom: 10px;
+    font-weight: 700;
+    font-size: 26px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 14px;
+    margin-bottom: 30px;
+    opacity: 0.8;
+}
+
+/* ===============================
+   INPUT GROUPS
+================================ */
+.input-group {
+    margin-bottom: 20px;
+}
+
+label {
+    font-size: 13px;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 6px;
+}
+
+/* ===============================
+   INPUT FIELDS
+================================ */
+input, select {
+    width: 100%;
+    padding: 12px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: rgba(255, 255, 255, 0.15);
+    color: white;
+    transition: 0.3s;
+}
+
+/* Input Focus Glow */
+input:focus, select:focus {
+    box-shadow: 0 0 15px #00f2fe;
+    transform: scale(1.02);
+}
+
+/* ===============================
+   BUTTON
+================================ */
+button {
+    margin-top: 25px;
+    width: 100%;
+    padding: 14px;
+    border-radius: 40px;
+    border: none;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    background: linear-gradient(to right, #00f2fe, #4facfe);
+    color: black;
+    transition: 0.3s ease;
+}
+
+/* Button Hover Effect */
+button:hover {
+    transform: scale(1.08);
+    box-shadow: 0 10px 30px rgba(0, 242, 254, 0.6);
+}
+
+/* ===============================
+   RESULT CARD
+================================ */
+.result-card {
+    background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    padding: 50px;
+    border-radius: 25px;
+    width: 400px;
+    text-align: center;
+    color: white;
+    box-shadow: 0 15px 50px rgba(0, 0, 0, 0.5);
+    animation: fadeInUp 1s ease;
+}
+
+.result-card h2 {
+    margin-bottom: 15px;
+}
+
+.confidence {
+    font-size: 18px;
+    margin-top: 10px;
+    font-weight: 500;
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+@media (max-width: 500px) {
+    .glass-card, .result-card {
+        width: 90%;
+        padding: 30px;
+    }
+}

@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mental Health AI</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="glass-card">
+            <h1>🧠 AI Mental Health Analyzer</h1>
+            <p class="subtitle">Predict mental wellness using Machine Learning</p>
+
+            <form action="/predict" method="POST">
+
+                <div class="input-group">
+                    <label>Age</label>
+                    <input type="number" name="age" required>
+                </div>
+
+                <div class="input-group">
+                    <label>Gender</label>
+                    <select name="gender" required>
+                        <option value="">Select</option>
+                        <option value="0">Female</option>
+                        <option value="1">Male</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Family History</label>
+                    <select name="family_history" required>
+                        <option value="">Select</option>
+                        <option value="0">No</option>
+                        <option value="1">Yes</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label>Work Interference</label>
+                    <select name="work_interfere" required>
+                        <option value="">Select</option>
+                        <option value="0">Never</option>
+                        <option value="1">Rarely</option>
+                        <option value="2">Sometimes</option>
+                        <option value="3">Often</option>
+                    </select>
+                </div>
+
+                <button type="submit">🚀 Analyze Now</button>
+
+            </form>
+        </div>
+
+    </div>
+
+</body>
+</html>
